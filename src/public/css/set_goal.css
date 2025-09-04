@@ -1,0 +1,133 @@
+html {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: solid 1px rgba(0, 0, 0, 0.241);
+}
+
+.header__heading {
+    height: 100%;
+    text-align: center;
+    font-size: 40px;
+    margin: 0px;
+    margin-left: 20px;
+    color: rgba(246, 90, 207, 0.678);
+    font-weight: lighter;
+    font-family: "Libertinus Math", system-ui;
+    letter-spacing: 0.05em;
+}
+
+.header__nav {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: 25%;
+}
+
+.nav__link {
+    height: 40px;
+    width: 140px;
+    margin-right: 15px;
+
+    background-color: rgba(128, 128, 128, 0.083);
+    font-size: 15px;
+    padding: 7px 15px;
+    border: solid 1px rgba(128, 128, 128, 0.53);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.content {
+    background-color: rgba(128, 128, 128, 0.058);
+    height: 100%;
+}
+
+.setting__inner {
+    width: 30%;
+    margin: 250px auto;
+    padding: 10px;
+    padding-bottom: 30px;
+    text-align: center;
+    background-color: #FDFEFE;
+}
+
+.setting__title {
+    margin-bottom: 40px;
+    font-size: 24px;
+}
+
+.setting-form__parts {
+    display: flex;
+    align-items: flex-end;
+}
+
+.setting-form__unit {
+    width: 25px;
+    margin-left: 10px;
+}
+
+.setting-form__input {
+    display: block;
+    position: relative;
+    padding: 8px 12px;
+    width: 100%;
+    height: 40px;
+    border: solid 1px #beb1a6b4;
+    border-radius: 5px;
+    background-color: clear;
+    color: #0000004a;
+}
+
+.back {
+    width: 40%;
+    padding: 5px;
+    margin-right: 20px;
+    font-size: 16px;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(128, 128, 128, 0.074);
+    cursor: pointer;
+}
+
+.button-update {
+    width: 40%;
+    padding: 5px;
+    font-size: 16px;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    background-image: linear-gradient(135deg, #7253f0ac, #7a68ee64, #cf5ce37c, #f5b5ef);
+    cursor: pointer;
+}
+
+.setting-form__error-message {
+    color: #FF9494;
+}
+
+.button-content {
+    display: flex;
+    justify-content: center;
+}
